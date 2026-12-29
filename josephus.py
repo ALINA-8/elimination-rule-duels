@@ -1,6 +1,5 @@
 """Elimination rules and comparison criteria, using one-based positions.
 
-Notation follows the Ukrainian manuscript (17-page revised version).
 A means the first rule wins, B the second, T a tie.
 """
 from fractions import Fraction

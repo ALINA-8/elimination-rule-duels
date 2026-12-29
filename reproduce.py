@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """Regenerate numerical tables, data, and figures 1–7 from the definitions.
 
-The plot styling is newly drawn; the numerical inputs correspond to the
-revised manuscript. All CSV files are UTF-8 with headers.
+All CSV files are UTF-8 with headers.
 """
 import csv
 from fractions import Fraction

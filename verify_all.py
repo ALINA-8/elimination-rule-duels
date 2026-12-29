@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Finite computational checks accompanying the manuscript; not proofs.
+"""Finite computational checks for the paper.
 
-Run python verify_all.py for the published parameter ranges, or --quick
+Run python verify_all.py for the full parameter ranges, or --quick
 for a smoke test. Explicit AssertionError checks are active even with -O.
 """
 import argparse

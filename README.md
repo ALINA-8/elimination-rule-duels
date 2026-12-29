@@ -1,11 +1,7 @@
-# Josephus duels: computational supplement
+# Josephus duels
 
-Supplementary code and numerical data for the manuscript
-**Combinatorial Properties of Win Words in Duels of Elimination Rules**
-(«Комбінаторні властивості слів перемог у дуелях правил вибування»).
-
-The theorem, table and figure numbers refer to the revised 17-page Ukrainian manuscript.
-The manuscript is not distributed in this repository.
+Supplementary code and numerical data for the paper
+**Combinatorial Properties of Win Words in Duels of Elimination Rules**.
 
 ## Contents
 
@@ -13,7 +9,7 @@ The manuscript is not distributed in this repository.
 | --- | --- |
 | `josephus.py` | Definitions of the circular and row elimination rules, seven comparison criteria, bitwise formulas, win words, Hamming distance, reset points and the periodic-direction automaton |
 | `verify_all.py` | Independent finite checks of formulas, blocks, numerical examples and printed tables; exits with an error on a discrepancy |
-| `reproduce.py` | Regeneration of all four tables and all seven figures; exports the numerical inputs |
+| `reproduce.py` | Generates tables and figures and exports the numerical data |
 | `requirements.txt` | Python dependencies |
 | `results/data/` | CSV files for the tables and figures, and Section 7 numerical observations |
 | `results/figures/` | Regenerated figures as PDF and PNG |
@@ -43,10 +39,8 @@ To write regenerated data elsewhere:
 python reproduce.py --output regenerated
 ```
 
-The full run takes tens of seconds on a typical desktop, depending on the
-machine. The largest arrays in the plotting script have length 2^22 + 1;
-allow roughly 500 MB of available memory. No random sampling, internet
-connection, or external datasets are required after installing dependencies.
+The full verification run takes about 15 seconds on the test machine.
+Allow approximately 500 MB of memory for figure generation.
 
 ## Notation and example
 
@@ -100,23 +94,8 @@ Figure 7 CSV contains the actual plotted log-spaced points; extrema and tie
 counts in the numerical observations are calculated over the **entire**
 stated integer range.
 
-The figures are regenerated from the mathematical definitions using
-Matplotlib with English labels. They reproduce the mathematical content, not
-the exact original PDF layout. In Figure 3, m=3 and m=4 illustrate the odd
-and even cases; the other panels use the parameters specified by the manuscript.
+The figures are generated using Matplotlib. In Figure 3, m=3 and m=4
+illustrate the odd and even cases.
 
-**Scope.** These tests compare formulas and independently computed finite
-values, and illustrate asymptotic behavior. They do not replace analytical
-proofs, certify mathematical novelty, or establish any infinite limiting claim.
-Theorem 7.6 is illustrated by Figure 7, not established numerically.
-
-## Українською
-
-Це супровідні матеріали до статті «Комбінаторні властивості слів перемог
-у дуелях правил вибування». Скрипт `verify_all.py` перевіряє формули на
-скінченних діапазонах, а `reproduce.py` генерує таблиці, рисунки 1–7
-та відповідні CSV-дані. Нумерація результатів відповідає виправленому
-17-сторінковому рукопису. Чисельна перевірка не замінює доведень.
-
-The repository owner should choose any release license and citation metadata
-before public distribution.
+The computational checks cover finite ranges and do not replace the proofs.
+Figure 7 illustrates the asymptotic behavior described in Theorem 7.6.
