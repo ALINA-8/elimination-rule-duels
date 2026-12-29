@@ -1,0 +1,10 @@
+symbol,meaning
+J,Classical Josephus (step 2)
+H,"Row, always left"
+M,"Row, alternating L/R"
+K,Reversed classical counting
+"V_a,b","Circular steps a (even), b (odd)"
+A,First rule wins
+B,Second rule wins
+T,Tie
+L/R,Left/right

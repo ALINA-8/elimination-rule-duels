@@ -1,0 +1,16 @@
+PASS rules (2.1), Cor. 3.2: direct Jq q=1..8, n<=1500; K,H,M,V (six step pairs), n<=2500
+PASS Lemmas 2.2–2.3: n<=100, all m-bit masks m<=11
+PASS Theorem 3.1: 349,524 effective direction prefixes, n<=1023
+PASS Theorems 3.3, 3.8: 4,094, 2,047 blocks; m<=11
+PASS Prop. 4.1, Theorems 4.2 & 4.4: 4,092 successive-block comparisons; m<=10 in D_m
+PASS Theorem 3.6 examples: finite checks of the constructed periodic-direction DFA and recovery
+PASS Corollaries 4.3 & 4.5: first 13 exact distances for alternating directions
+PASS Theorem 5.1: 946 distinct exact rational targets, 8514 (m,alpha) pairs
+PASS Remark 5.2: five exact run-length examples at m=12
+PASS Theorem 6.1, Prop. 6.2, Theorem 6.3, Cor. 6.4, Prop. 6.5: all n<=262143
+PASS Tables 2 & 4: printed survivor values, all nine word prefixes and run sequences
+PASS Prop. 7.2: all reset points q=1..12, n<=1048576
+PASS Prop. 7.3: all 780 pairs 1<=p<q<=40, 2<=n<=65536
+PASS Theorem 7.4: 47,181,825 finite (p,q,N) checks; q<=10, N<=1048576
+NOTE Theorems 3.6, 4.2/4.4 limits, 7.3(d), 7.4 and 7.6 require proofs for infinite claims.
+All finite checks passed (full, 13.7s).

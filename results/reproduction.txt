@@ -1,0 +1,79 @@
+Created figure 1 and data
+Created figure 2 and data
+Created figure 3 and data
+Created figure 4 and data
+Created figure 5 and data
+Created figure 6 and data
+[
+  {
+    "p": 2,
+    "q": 3,
+    "ties_through_2_18": 12,
+    "min_longest_run_ratio": 0.16656494140625,
+    "max_longest_run_ratio": 0.31689453125,
+    "frequency_min_2_14_to_2_22": 0.4150856173299687,
+    "frequency_max_2_14_to_2_22": 0.6211005199306759,
+    "prefix": "BATBAABAATBBAABBBBBA",
+    "first_run_lengths": [
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      2,
+      5,
+      9,
+      1,
+      1,
+      15,
+      17,
+      6,
+      12,
+      1,
+      22,
+      23,
+      30,
+      59
+    ]
+  },
+  {
+    "p": 3,
+    "q": 4,
+    "ties_through_2_18": 12,
+    "min_longest_run_ratio": 0.12658309936523438,
+    "max_longest_run_ratio": 0.2123870849609375,
+    "frequency_min_2_14_to_2_22": 0.42983134005150236,
+    "frequency_max_2_14_to_2_22": 0.596783651449849,
+    "prefix": "ATBABAATBBAABBAAAAAB",
+    "first_run_lengths": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      2,
+      5,
+      1,
+      2,
+      1,
+      4,
+      2,
+      8,
+      8,
+      5,
+      14,
+      1,
+      2,
+      1
+    ]
+  }
+]
+Created figure 7 and data

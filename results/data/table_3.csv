@@ -1,0 +1,8 @@
+criterion,quantity,wins
+position,x,greater
+D1,"min(x-1,n-x+1)",smaller
+center,abs(2*x-n-1),smaller
+depth,floor(log2(x)),smaller
+target,abs(x-alpha*n),smaller
+thue_morse,popcount(x) mod 2,greater
+paperfolding,bit left of the least significant 1,greater

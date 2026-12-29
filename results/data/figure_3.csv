@@ -1,0 +1,29 @@
+panel,m,direction_pattern,criterion,k_start,run_length,normalized_start,normalized_end,winner
+(a) Alternating directions,3,LR,position,0,4,0.0,0.5,B
+(a) Alternating directions,3,LR,position,4,4,0.5,1.0,A
+(a) Alternating directions,4,LR,position,0,4,0.0,0.25,B
+(a) Alternating directions,4,LR,position,4,12,0.25,1.0,A
+(a) Alternating directions,4,LR,D1,0,4,0.0,0.25,A
+(a) Alternating directions,4,LR,D1,4,4,0.25,0.5,B
+(a) Alternating directions,4,LR,D1,8,8,0.5,1.0,A
+(a) Alternating directions,4,LR,center,0,4,0.0,0.25,B
+(a) Alternating directions,4,LR,center,4,4,0.25,0.5,A
+(a) Alternating directions,4,LR,center,8,8,0.5,1.0,B
+(b) Periodic directions LRR,1,LRR,position,0,1,0.0,0.5,B
+(b) Periodic directions LRR,1,LRR,position,1,1,0.5,1.0,A
+(b) Periodic directions LRR,2,LRR,position,0,1,0.0,0.25,B
+(b) Periodic directions LRR,2,LRR,position,1,3,0.25,1.0,A
+(b) Periodic directions LRR,3,LRR,position,0,1,0.0,0.125,B
+(b) Periodic directions LRR,3,LRR,position,1,7,0.125,1.0,A
+(b) Periodic directions LRR,4,LRR,position,0,8,0.0,0.5,B
+(b) Periodic directions LRR,4,LRR,position,8,8,0.5,1.0,A
+(b) Periodic directions LRR,5,LRR,position,0,8,0.0,0.25,B
+(b) Periodic directions LRR,5,LRR,position,8,24,0.25,1.0,A
+(b) Periodic directions LRR,6,LRR,position,0,8,0.0,0.125,B
+(b) Periodic directions LRR,6,LRR,position,8,56,0.125,1.0,A
+(b) Periodic directions LRR,7,LRR,position,0,64,0.0,0.5,B
+(b) Periodic directions LRR,7,LRR,position,64,64,0.5,1.0,A
+(b) Periodic directions LRR,8,LRR,position,0,64,0.0,0.25,B
+(b) Periodic directions LRR,8,LRR,position,64,192,0.25,1.0,A
+(b) Periodic directions LRR,9,LRR,position,0,64,0.0,0.125,B
+(b) Periodic directions LRR,9,LRR,position,64,448,0.125,1.0,A

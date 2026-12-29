@@ -1,0 +1,373 @@
+duel,criterion,n,J,second_position,winner
+J:H,position,2,1,2,B
+J:H,position,3,3,2,A
+J:H,position,4,1,4,B
+J:H,position,5,3,4,B
+J:H,position,6,5,4,A
+J:H,position,7,7,4,A
+J:H,position,8,1,8,B
+J:H,position,9,3,8,B
+J:H,position,10,5,8,B
+J:H,position,11,7,8,B
+J:H,position,12,9,8,A
+J:H,position,13,11,8,A
+J:H,position,14,13,8,A
+J:H,position,15,15,8,A
+J:H,position,16,1,16,B
+J:H,position,17,3,16,B
+J:H,position,18,5,16,B
+J:H,position,19,7,16,B
+J:H,position,20,9,16,B
+J:H,position,21,11,16,B
+J:H,position,22,13,16,B
+J:H,position,23,15,16,B
+J:H,position,24,17,16,A
+J:H,position,25,19,16,A
+J:H,position,26,21,16,A
+J:H,position,27,23,16,A
+J:H,position,28,25,16,A
+J:H,position,29,27,16,A
+J:H,position,30,29,16,A
+J:H,position,31,31,16,A
+J:H,position,32,1,32,B
+J:H,position,33,3,32,B
+J:H,position,34,5,32,B
+J:H,position,35,7,32,B
+J:H,position,36,9,32,B
+J:H,position,37,11,32,B
+J:H,position,38,13,32,B
+J:H,position,39,15,32,B
+J:H,position,40,17,32,B
+J:H,position,41,19,32,B
+J:H,position,42,21,32,B
+J:H,position,43,23,32,B
+J:H,position,44,25,32,B
+J:H,position,45,27,32,B
+J:H,position,46,29,32,B
+J:H,position,47,31,32,B
+J:H,position,48,33,32,A
+J:H,position,49,35,32,A
+J:H,position,50,37,32,A
+J:H,position,51,39,32,A
+J:H,position,52,41,32,A
+J:H,position,53,43,32,A
+J:H,position,54,45,32,A
+J:H,position,55,47,32,A
+J:H,position,56,49,32,A
+J:H,position,57,51,32,A
+J:H,position,58,53,32,A
+J:H,position,59,55,32,A
+J:H,position,60,57,32,A
+J:H,position,61,59,32,A
+J:H,position,62,61,32,A
+J:H,position,63,63,32,A
+J:M,position,2,1,2,B
+J:M,position,3,3,2,A
+J:M,position,4,1,2,B
+J:M,position,5,3,2,A
+J:M,position,6,5,4,A
+J:M,position,7,7,4,A
+J:M,position,8,1,6,B
+J:M,position,9,3,6,B
+J:M,position,10,5,8,B
+J:M,position,11,7,8,B
+J:M,position,12,9,6,A
+J:M,position,13,11,6,A
+J:M,position,14,13,8,A
+J:M,position,15,15,8,A
+J:M,position,16,1,6,B
+J:M,position,17,3,6,B
+J:M,position,18,5,8,B
+J:M,position,19,7,8,B
+J:M,position,20,9,6,A
+J:M,position,21,11,6,A
+J:M,position,22,13,8,A
+J:M,position,23,15,8,A
+J:M,position,24,17,14,A
+J:M,position,25,19,14,A
+J:M,position,26,21,16,A
+J:M,position,27,23,16,A
+J:M,position,28,25,14,A
+J:M,position,29,27,14,A
+J:M,position,30,29,16,A
+J:M,position,31,31,16,A
+J:M,position,32,1,22,B
+J:M,position,33,3,22,B
+J:M,position,34,5,24,B
+J:M,position,35,7,24,B
+J:M,position,36,9,22,B
+J:M,position,37,11,22,B
+J:M,position,38,13,24,B
+J:M,position,39,15,24,B
+J:M,position,40,17,30,B
+J:M,position,41,19,30,B
+J:M,position,42,21,32,B
+J:M,position,43,23,32,B
+J:M,position,44,25,30,B
+J:M,position,45,27,30,B
+J:M,position,46,29,32,B
+J:M,position,47,31,32,B
+J:M,position,48,33,22,A
+J:M,position,49,35,22,A
+J:M,position,50,37,24,A
+J:M,position,51,39,24,A
+J:M,position,52,41,22,A
+J:M,position,53,43,22,A
+J:M,position,54,45,24,A
+J:M,position,55,47,24,A
+J:M,position,56,49,30,A
+J:M,position,57,51,30,A
+J:M,position,58,53,32,A
+J:M,position,59,55,32,A
+J:M,position,60,57,30,A
+J:M,position,61,59,30,A
+J:M,position,62,61,32,A
+J:M,position,63,63,32,A
+J:K,position,2,1,2,B
+J:K,position,3,3,1,A
+J:K,position,4,1,4,B
+J:K,position,5,3,3,T
+J:K,position,6,5,2,A
+J:K,position,7,7,1,A
+J:K,position,8,1,8,B
+J:K,position,9,3,7,B
+J:K,position,10,5,6,B
+J:K,position,11,7,5,A
+J:K,position,12,9,4,A
+J:K,position,13,11,3,A
+J:K,position,14,13,2,A
+J:K,position,15,15,1,A
+J:K,position,16,1,16,B
+J:K,position,17,3,15,B
+J:K,position,18,5,14,B
+J:K,position,19,7,13,B
+J:K,position,20,9,12,B
+J:K,position,21,11,11,T
+J:K,position,22,13,10,A
+J:K,position,23,15,9,A
+J:K,position,24,17,8,A
+J:K,position,25,19,7,A
+J:K,position,26,21,6,A
+J:K,position,27,23,5,A
+J:K,position,28,25,4,A
+J:K,position,29,27,3,A
+J:K,position,30,29,2,A
+J:K,position,31,31,1,A
+J:K,position,32,1,32,B
+J:K,position,33,3,31,B
+J:K,position,34,5,30,B
+J:K,position,35,7,29,B
+J:K,position,36,9,28,B
+J:K,position,37,11,27,B
+J:K,position,38,13,26,B
+J:K,position,39,15,25,B
+J:K,position,40,17,24,B
+J:K,position,41,19,23,B
+J:K,position,42,21,22,B
+J:K,position,43,23,21,A
+J:K,position,44,25,20,A
+J:K,position,45,27,19,A
+J:K,position,46,29,18,A
+J:K,position,47,31,17,A
+J:K,position,48,33,16,A
+J:K,position,49,35,15,A
+J:K,position,50,37,14,A
+J:K,position,51,39,13,A
+J:K,position,52,41,12,A
+J:K,position,53,43,11,A
+J:K,position,54,45,10,A
+J:K,position,55,47,9,A
+J:K,position,56,49,8,A
+J:K,position,57,51,7,A
+J:K,position,58,53,6,A
+J:K,position,59,55,5,A
+J:K,position,60,57,4,A
+J:K,position,61,59,3,A
+J:K,position,62,61,2,A
+J:K,position,63,63,1,A
+"J:V(1,3)",position,2,1,2,B
+"J:V(1,3)",position,3,3,2,A
+"J:V(1,3)",position,4,1,3,B
+"J:V(1,3)",position,5,3,1,A
+"J:V(1,3)",position,6,5,2,A
+"J:V(1,3)",position,7,7,5,A
+"J:V(1,3)",position,8,1,6,B
+"J:V(1,3)",position,9,3,9,B
+"J:V(1,3)",position,10,5,10,B
+"J:V(1,3)",position,11,7,2,A
+"J:V(1,3)",position,12,9,3,A
+"J:V(1,3)",position,13,11,6,A
+"J:V(1,3)",position,14,13,7,A
+"J:V(1,3)",position,15,15,10,A
+"J:V(1,3)",position,16,1,11,B
+"J:V(1,3)",position,17,3,14,B
+"J:V(1,3)",position,18,5,15,B
+"J:V(1,3)",position,19,7,18,B
+"J:V(1,3)",position,20,9,19,B
+"J:V(1,3)",position,21,11,1,A
+"J:V(1,3)",position,22,13,2,A
+"J:V(1,3)",position,23,15,5,A
+"J:V(1,3)",position,24,17,6,A
+"J:V(1,3)",position,25,19,9,A
+"J:V(1,3)",position,26,21,10,A
+"J:V(1,3)",position,27,23,13,A
+"J:V(1,3)",position,28,25,14,A
+"J:V(1,3)",position,29,27,17,A
+"J:V(1,3)",position,30,29,18,A
+"J:V(1,3)",position,31,31,21,A
+"J:V(1,3)",position,32,1,22,B
+"J:V(1,3)",position,33,3,25,B
+"J:V(1,3)",position,34,5,26,B
+"J:V(1,3)",position,35,7,29,B
+"J:V(1,3)",position,36,9,30,B
+"J:V(1,3)",position,37,11,33,B
+"J:V(1,3)",position,38,13,34,B
+"J:V(1,3)",position,39,15,37,B
+"J:V(1,3)",position,40,17,38,B
+"J:V(1,3)",position,41,19,41,B
+"J:V(1,3)",position,42,21,42,B
+"J:V(1,3)",position,43,23,2,A
+"J:V(1,3)",position,44,25,3,A
+"J:V(1,3)",position,45,27,6,A
+"J:V(1,3)",position,46,29,7,A
+"J:V(1,3)",position,47,31,10,A
+"J:V(1,3)",position,48,33,11,A
+"J:V(1,3)",position,49,35,14,A
+"J:V(1,3)",position,50,37,15,A
+"J:V(1,3)",position,51,39,18,A
+"J:V(1,3)",position,52,41,19,A
+"J:V(1,3)",position,53,43,22,A
+"J:V(1,3)",position,54,45,23,A
+"J:V(1,3)",position,55,47,26,A
+"J:V(1,3)",position,56,49,27,A
+"J:V(1,3)",position,57,51,30,A
+"J:V(1,3)",position,58,53,31,A
+"J:V(1,3)",position,59,55,34,A
+"J:V(1,3)",position,60,57,35,A
+"J:V(1,3)",position,61,59,38,A
+"J:V(1,3)",position,62,61,39,A
+"J:V(1,3)",position,63,63,42,A
+"J:V(3,1)",position,2,1,2,B
+"J:V(3,1)",position,3,3,3,T
+"J:V(3,1)",position,4,1,2,B
+"J:V(3,1)",position,5,3,3,T
+"J:V(3,1)",position,6,5,6,B
+"J:V(3,1)",position,7,7,7,T
+"J:V(3,1)",position,8,1,2,B
+"J:V(3,1)",position,9,3,3,T
+"J:V(3,1)",position,10,5,6,B
+"J:V(3,1)",position,11,7,7,T
+"J:V(3,1)",position,12,9,10,B
+"J:V(3,1)",position,13,11,11,T
+"J:V(3,1)",position,14,13,14,B
+"J:V(3,1)",position,15,15,15,T
+"J:V(3,1)",position,16,1,2,B
+"J:V(3,1)",position,17,3,3,T
+"J:V(3,1)",position,18,5,6,B
+"J:V(3,1)",position,19,7,7,T
+"J:V(3,1)",position,20,9,10,B
+"J:V(3,1)",position,21,11,11,T
+"J:V(3,1)",position,22,13,14,B
+"J:V(3,1)",position,23,15,15,T
+"J:V(3,1)",position,24,17,18,B
+"J:V(3,1)",position,25,19,19,T
+"J:V(3,1)",position,26,21,22,B
+"J:V(3,1)",position,27,23,23,T
+"J:V(3,1)",position,28,25,26,B
+"J:V(3,1)",position,29,27,27,T
+"J:V(3,1)",position,30,29,30,B
+"J:V(3,1)",position,31,31,31,T
+"J:V(3,1)",position,32,1,2,B
+"J:V(3,1)",position,33,3,3,T
+"J:V(3,1)",position,34,5,6,B
+"J:V(3,1)",position,35,7,7,T
+"J:V(3,1)",position,36,9,10,B
+"J:V(3,1)",position,37,11,11,T
+"J:V(3,1)",position,38,13,14,B
+"J:V(3,1)",position,39,15,15,T
+"J:V(3,1)",position,40,17,18,B
+"J:V(3,1)",position,41,19,19,T
+"J:V(3,1)",position,42,21,22,B
+"J:V(3,1)",position,43,23,23,T
+"J:V(3,1)",position,44,25,26,B
+"J:V(3,1)",position,45,27,27,T
+"J:V(3,1)",position,46,29,30,B
+"J:V(3,1)",position,47,31,31,T
+"J:V(3,1)",position,48,33,34,B
+"J:V(3,1)",position,49,35,35,T
+"J:V(3,1)",position,50,37,38,B
+"J:V(3,1)",position,51,39,39,T
+"J:V(3,1)",position,52,41,42,B
+"J:V(3,1)",position,53,43,43,T
+"J:V(3,1)",position,54,45,46,B
+"J:V(3,1)",position,55,47,47,T
+"J:V(3,1)",position,56,49,50,B
+"J:V(3,1)",position,57,51,51,T
+"J:V(3,1)",position,58,53,54,B
+"J:V(3,1)",position,59,55,55,T
+"J:V(3,1)",position,60,57,58,B
+"J:V(3,1)",position,61,59,59,T
+"J:V(3,1)",position,62,61,62,B
+"J:V(3,1)",position,63,63,63,T
+J:M (P),paperfolding,2,1,2,T
+J:M (P),paperfolding,3,3,2,A
+J:M (P),paperfolding,4,1,2,T
+J:M (P),paperfolding,5,3,2,A
+J:M (P),paperfolding,6,5,4,T
+J:M (P),paperfolding,7,7,4,A
+J:M (P),paperfolding,8,1,6,B
+J:M (P),paperfolding,9,3,6,T
+J:M (P),paperfolding,10,5,8,T
+J:M (P),paperfolding,11,7,8,A
+J:M (P),paperfolding,12,9,6,B
+J:M (P),paperfolding,13,11,6,T
+J:M (P),paperfolding,14,13,8,T
+J:M (P),paperfolding,15,15,8,A
+J:M (P),paperfolding,16,1,6,B
+J:M (P),paperfolding,17,3,6,T
+J:M (P),paperfolding,18,5,8,T
+J:M (P),paperfolding,19,7,8,A
+J:M (P),paperfolding,20,9,6,B
+J:M (P),paperfolding,21,11,6,T
+J:M (P),paperfolding,22,13,8,T
+J:M (P),paperfolding,23,15,8,A
+J:M (P),paperfolding,24,17,14,B
+J:M (P),paperfolding,25,19,14,T
+J:M (P),paperfolding,26,21,16,T
+J:M (P),paperfolding,27,23,16,A
+J:M (P),paperfolding,28,25,14,B
+J:M (P),paperfolding,29,27,14,T
+J:M (P),paperfolding,30,29,16,T
+J:M (P),paperfolding,31,31,16,A
+J:M (P),paperfolding,32,1,22,B
+J:M (P),paperfolding,33,3,22,T
+J:M (P),paperfolding,34,5,24,B
+J:M (P),paperfolding,35,7,24,T
+J:M (P),paperfolding,36,9,22,B
+J:M (P),paperfolding,37,11,22,T
+J:M (P),paperfolding,38,13,24,B
+J:M (P),paperfolding,39,15,24,T
+J:M (P),paperfolding,40,17,30,B
+J:M (P),paperfolding,41,19,30,T
+J:M (P),paperfolding,42,21,32,T
+J:M (P),paperfolding,43,23,32,A
+J:M (P),paperfolding,44,25,30,B
+J:M (P),paperfolding,45,27,30,T
+J:M (P),paperfolding,46,29,32,T
+J:M (P),paperfolding,47,31,32,A
+J:M (P),paperfolding,48,33,22,B
+J:M (P),paperfolding,49,35,22,T
+J:M (P),paperfolding,50,37,24,B
+J:M (P),paperfolding,51,39,24,T
+J:M (P),paperfolding,52,41,22,B
+J:M (P),paperfolding,53,43,22,T
+J:M (P),paperfolding,54,45,24,B
+J:M (P),paperfolding,55,47,24,T
+J:M (P),paperfolding,56,49,30,B
+J:M (P),paperfolding,57,51,30,T
+J:M (P),paperfolding,58,53,32,T
+J:M (P),paperfolding,59,55,32,A
+J:M (P),paperfolding,60,57,30,B
+J:M (P),paperfolding,61,59,30,T
+J:M (P),paperfolding,62,61,32,T
+J:M (P),paperfolding,63,63,32,A
